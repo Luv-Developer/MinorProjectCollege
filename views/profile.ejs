@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natural Resources - Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/profile.css">
+    <link rel = "icon" type = "image/icon" href = "/images/forest.png">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">EcoResources</div>
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="/">Resources</a>
+                <a href="/">Community</a>
+            </nav>
+        </header>
+
+        <!-- Profile Container -->
+        <div class="profile-container">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <div class="profile-avatar">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h1 class="profile-name"><%=  username  %></h1>
+                <p class="profile-title">Passionate User</p>
+                <p class="profile-bio">Passionate about sustainable resource management and conservation. Working to create a greener future through education and innovation.</p>
+                
+                <div class="profile-stats">
+                    <div class="stat">
+                        <div class="stat-value">4.5</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">16</div>
+                        <div class="stat-label">Badges</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Content -->
+            <div class="profile-content">
+                <!-- Personal Info Card -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Personal Information</h2>
+                        <div class="card-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value"><%=  username  %></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email</span>
+                            <span class="info-value"><%=  email   %></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Delhi, India</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Member Since</span>
+                            <span class="info-value"><%=  date   %></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Specialization</span>
+                            <span class="info-value">Renewable Resources</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Last Active</span>
+                            <span class="info-value">Today</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Card -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Environmental Skills</h2>
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Renewable Energy</span>
+                            <span class="progress-value">92%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="92"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Conservation</span>
+                            <span class="progress-value">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Sustainable Agriculture</span>
+                            <span class="progress-value">78%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="78"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Water Management</span>
+                            <span class="progress-value">88%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="88"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badges Card -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Eco Badges</h2>
+                        <div class="card-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                    </div>
+                    <div class="badges-container">
+                        <div class="badge">
+                            <div class="badge-icon">
+                                <i class="fas fa-sun"></i>
+                            </div>
+                            <div class="badge-info">
+                                <h4>Solar Advocate</h4>
+                                <p>Completed 10 solar projects</p>
+                            </div>
+                        </div>
+                        <div class="badge">
+                            <div class="badge-icon">
+                                <i class="fas fa-recycle"></i>
+                            </div>
+                            <div class="badge-info">
+                                <h4>Recycling Expert</h4>
+                                <p>Reduced waste by 75%</p>
+                            </div>
+                        </div>
+                        <div class="badge">
+                            <div class="badge-icon">
+                                <i class="fas fa-tree"></i>
+                            </div>
+                            <div class="badge-info">
+                                <h4>Forest Guardian</h4>
+                                <p>Planted 100+ trees</p>
+                            </div>
+                        </div>
+                        <div class="badge">
+                            <div class="badge-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div class="badge-info">
+                                <h4>Water Saver</h4>
+                                <p>Conserved 5000L water</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Recent Activity</h2>
+                        <div class="card-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                    </div>
+                    <ul class="activity-list">
+                        <li class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h3 class="activity-title">Started new reforestation project</h3>
+                                <p class="activity-time">2 hours ago</p>
+                            </div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h3 class="activity-title">Published research on solar efficiency</h3>
+                                <p class="activity-time">1 day ago</p>
+                            </div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h3 class="activity-title">Hosted community conservation workshop</h3>
+                                <p class="activity-time">3 days ago</p>
+                            </div>
+                        </li>
+                        <li class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h3 class="activity-title">Earned "Water Saver" badge</h3>
+                                <p class="activity-time">1 week ago</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="nature-elements" id="natureElements"></div>
+    <script src = "/javascripts/profile.js"></script>
+</body>
+</html>
